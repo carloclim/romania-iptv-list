@@ -1,6 +1,5 @@
 status,group,name,source,resolution,url
 dead,Documentare,Arcadia Television,curated,0,https://office.softer.ro/hls/stream.m3u8
-dead,Documentare,Digi World,curated,0,https://live3.cdn.dejacast.com/digiworld/digiworld_0.m3u8
 dead,Documentare,Hello Taste,override,0,https://stream1.antenaplay.ro/live/HelloTaste/playlist.m3u8
 dead,Documentare,MediCOOL TV,override,0,https://stream1.antenaplay.ro/live/MediCOOLTV/chunklist.m3u8
 dead,Generale,Angelus TV (1080p),iptv-org-ro,1080,https://video.angelustv.ro/hls/angelustv.m3u8
@@ -11,7 +10,7 @@ dead,Generale,Antena Stars,override,0,https://live7digi.antenaplay.ro/astars/ast
 dead,Generale,IasiTV Life (1080p) [Not 24/7],iptv-org-ro,1080,https://tv.streambox.ro/hls/itv/index.m3u8
 dead,Generale,Kanal D,override,0,https://stream2.kanald.ro/iphone/knd-live.m3u8
 dead,Generale,Mireasa Extra,iptv-org-ro,0,rtmp://stream1.antenaplay.ro/live/MireasaExtra
-dead,Generale,Traditional TV (1080p),iptv-org-ro,1080,http://83.103.149.75:8085/udp/239.30.0.9:4000
+dead,Generale,Prima PPV 3 (576p),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8
 dead,Muzica,Balkan TV,curated,0,https://live3.cdn.dejacast.com/balkantv/balkantv_0.m3u8
 dead,Muzica,Dibi TV,override,0,https://live3.cdn.dejacast.com/dibitv/dibitv_0.m3u8
 dead,Muzica,Noroc TV,curated,0,https://live3.cdn.dejacast.com/noroctv/noroctv_0.m3u8
@@ -25,6 +24,9 @@ dead,Sport,Digi Sport 1,curated,0,https://live3.cdn.dejacast.com/digisport1/digi
 dead,Sport,Digi Sport 2,curated,0,https://live3.cdn.dejacast.com/digisport2/digisport2_0.m3u8
 dead,Sport,Eurosport 1 Romania,curated,0,https://live3.cdn.dejacast.com/eurosport1ro/eurosport1ro_0.m3u8
 dead,Sport,Eurosport 2 Romania,curated,0,https://live3.cdn.dejacast.com/eurosport2ro/eurosport2ro_0.m3u8
+dead,Sport,Prima Sport 5 HD,override,0,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm
+dead,Sport,Prima Sport PPV 1,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm-got.htm
+dead,Sport,Prima Sport PPV 2,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l-got.htm
 dead,Sport,Realitatea Sportiva,override,0,https://streamx.realitatea.net/realitatea/sportiva_md/playlist.m3u8
 dead,Stiri,B1 TV,curated,0,https://live3.cdn.dejacast.com/b1tv/b1tv_0.m3u8
 geo,Documentare,Discovery Channel (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
@@ -32,8 +34,6 @@ geo,Documentare,Viasat Explore,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=ht
 geo,Documentare,Viasat History (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8
 geo,Documentare,Viasat Nature (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8
 geo,Filme,Comedy Central (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/comedi/usergenrx7zo1kr.m3u8
-geo,Filme,Pro Cinema,curated,0,https://cmero-ott-live-app-svod-sec.ssl.cdn.cra.cz/channels/cme-ro-procinema/playlist.m3u8
-geo,Generale,Digi 4K (2160p),iptv-org-ro,2160,http://92.5.166.217:3000/direct/2467663593
 geo,Generale,PRO 2,override,0,https://cmero-ott-live-app-svod-sec.ssl.cdn.cra.cz/channels/cme-ro-pro2/playlist.m3u8
 geo,Generale,PRO GOLD,override,0,https://cmero-ott-live-app-svod-sec.ssl.cdn.cra.cz/channels/cme-ro-progold/playlist.m3u8
 geo,Generale,PRO TV,override,0,https://cmero-ott-live-app-svod-sec.ssl.cdn.cra.cz/channels/cme-ro-prox/playlist.m3u8
@@ -44,11 +44,14 @@ geo,Kids,Duck TV (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https:/
 geo,Kids,JimJam (576p),override,576,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm
 geo,Muzica,Balcan Music TV (1080i),iptv-org-ro,1080,https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8
 geo,Muzica,Quantum TV (576p),iptv-org-ro,576,https://vs2140.vcdn.biz/0ca68e9e27bff1ff8d23519b5d9acbfe_megogo/live/hls/b/700_2490_4000/u_sid/0/o/190218421/rsid/0ad6062a-da94-4998-9598-08eece834674/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.66*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid9102974610344929476-b2490000.m3u8
+timeout,Generale,Bihor TV (576p),iptv-org-ro,576,https://bihor-tv.ro/hls/bihortv.m3u8
+timeout,Generale,PRO TV International (576p),iptv-org-ro,576,http://85.14.32.26:8800/udp/239.100.10.209:5000
 timeout,Muzica,Tezaur TV,curated,0,https://testcam.go.ro:8080/hls/tezaurtv.m3u8
 timeout,Stiri,Realitatea Plus,override,0,https://edge.realitatea.net/realitatea/plus_fq/playlist.m3u8
 working,Documentare,Agro TV [Not 24/7],curated,0,https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
 working,Documentare,Digi Animal World,iptv-org-ro,0,https://dokagents.site/live/digianimalw/mono.m3u8
 working,Documentare,Digi Life,iptv-org-ro,0,https://dokagents.site/live/digilife/mono.m3u8
+working,Documentare,Digi World (576i),iptv-org-ro,576,https://dokagents.site/live/digiworld/mono.m3u8
 working,Documentare,Food Network (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
 working,Documentare,HGTV (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8
 working,Documentare,History (576i),override,576,http://91.235.165.117:8001/play/a08t/index.m3u8
@@ -70,6 +73,8 @@ working,Filme,Happy Channel HD (1080i),iptv-org-ro,1080,https://live77cdn2.anten
 working,Filme,HBO (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
 working,Filme,HBO 2 (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
 working,Filme,HBO 3 (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8
+working,Filme,Prima Comedy,iptv-org-ro,0,https://dokagents.site/live/primacomedy/mono.m3u8
+working,Filme,Pro Cinema (576i),iptv-org-ro,576,https://dokagents.site/live/procinema/mono.m3u8
 working,Filme,Timeless Dizi Channel (576i),override,576,https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 working,Filme,Warner TV (576i),iptv-org-ro,576,http://91.235.165.117:8001/play/a08h/index.m3u8
 working,Generale,A7TV (1080p),iptv-org-ro,1080,https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
@@ -82,7 +87,6 @@ working,Generale,Ardeal TV,iptv-org-ro,0,https://kick.n4ri.xyz/ardealtv/index.m3
 working,Generale,Arges TV (720p),iptv-org-ro,720,https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
 working,Generale,AS TV (576p),iptv-org-ro,576,https://s2.netstreaming.eu/astv.m3u8
 working,Generale,Beauty ON (576i),iptv-org-ro,576,http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
-working,Generale,Bihor TV (576p),iptv-org-ro,576,https://bihor-tv.ro/hls/bihortv.m3u8
 working,Generale,Chefi la cutite (576p),iptv-org-ro,576,https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
 working,Generale,Chefi.ro (1080p),iptv-org-ro,1080,https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 working,Generale,CineWow (576i),iptv-org-ro,576,https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
@@ -123,9 +127,7 @@ working,Generale,NHL AntenaPlay (576p) [Not 24/7],iptv-org-ro,576,https://stream
 working,Generale,Nostalgia TV (1080p),iptv-org-ro,1080,https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 working,Generale,Observator News (360p),iptv-org-ro,360,https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 working,Generale,Orizont TV (576i),iptv-org-ro,576,https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
-working,Generale,Prima PPV 3 (576p),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8
 working,Generale,Prima TV,iptv-org-ro,0,http://89.44.231.73:7000/primatv
-working,Generale,PRO TV International (576p),iptv-org-ro,576,http://85.14.32.26:8800/udp/239.100.10.209:5000
 working,Generale,PROFI 24 TV (720p),iptv-org-ro,720,https://live.ro24tv.ro/hls/stream.m3u8
 working,Generale,Qub TV (720p),iptv-org-ro,720,https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
 working,Generale,Roman TV (720p),iptv-org-ro,720,https://twitch.n4ri.xyz/romantv__/index.m3u8
@@ -137,6 +139,7 @@ working,Generale,SkyShowtime 1,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=ht
 working,Generale,SkyShowtime 2,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
 working,Generale,SperantaTV (1080p),iptv-org-ro,1080,https://jstre.am/live/jsl:2gNjpghXRLE.m3u8
 working,Generale,Telestar1,free-tv-ro,0,https://dvb.tennet.ro/mobile_tv/telestar.m3u8
+working,Generale,Traditional TV (1080p),iptv-org-ro,1080,http://83.103.149.75:8085/udp/239.30.0.9:4000
 working,Generale,Trinitas TV (576i),iptv-org-ro,576,https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 working,Generale,TV Arad (576i),iptv-org-ro,576,https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8
 working,Generale,TV AS,iptv-org-ro,0,https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
@@ -205,9 +208,6 @@ working,Sport,Prima Sport 1 (576p),iptv-org-ro,576,http://91.235.165.117:8001/pl
 working,Sport,Prima Sport 2 (576p),iptv-org-ro,576,http://91.235.165.117:8001/play/a07y/index.m3u8
 working,Sport,Prima Sport 3 (576p),iptv-org-ro,576,http://91.235.165.117:8001/play/a07z/index.m3u8
 working,Sport,Prima Sport 4 (576p),iptv-org-ro,576,http://91.235.165.117:8001/play/a080/index.m3u8
-working,Sport,Prima Sport 5 HD,override,0,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm
-working,Sport,Prima Sport PPV 1,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm-got.htm
-working,Sport,Prima Sport PPV 2,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l-got.htm
 working,Sport,Pro Arena HD (1080p),iptv-org-ro,1080,http://91.235.165.117:8001/play/a082/index.m3u8
 working,Sport,Sport Extra (576p),iptv-org-ro,576,http://91.235.165.117:8001/play/a087/index.m3u8
 working,Sport,Sport Total FM (576i),iptv-org-ro,576,https://livesptfm.com/SPTFM/Live/playlist.m3u8
@@ -224,4 +224,5 @@ working,Stiri,National 24 Plus,iptv-org-ro,0,https://hls01ns.antenaplay.ro/hls/n
 working,Stiri,Prima News,iptv-org-ro,0,https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
 working,Stiri,PROTV News (1080p) [Geo-blocked],override,1080,https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
 working,Stiri,Realitatea Star (576i),override,576,https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
+working,Stiri,RepublikaNews TV,iptv-org-ro,0,https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8
 working,Stiri,Romania TV (576p),iptv-org-ro,576,https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8
