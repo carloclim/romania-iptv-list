@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz" tvg-shift="0" deinterlace="-1"
 ## Lista IPTV Romania - agregata automat
-## Generat automat: 2026-12-08 14:58 UTC  |  Canale: 22
+## Generat automat: 2026-12-09 17:27 UTC  |  Canale: 22
 ## Surse: curated, free-tv-ro, iptv-org-ro, override
 ## Nu se stocheaza fisiere video; doar linkuri publice. Vezi README (nota legala).
 
@@ -72,5 +72,5 @@ https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="TequilaMusicTV.ro@SD" tvg-name="Tequila Music TV" tvg-logo="https://tequilamusic.net/favicon.ico" group-title="Muzica",Tequila Music TV
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 
-#EXTINF:-1 tvg-id="UTV.ro@SD" tvg-name="UTV (576i)" tvg-logo="https://utv.ro/favicon.ico" group-title="Muzica",UTV (576i)
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
+#EXTINF:-1 tvg-id="UTV.ro@HD" tvg-name="UTV HD (1080i)" tvg-logo="https://utv.ro/favicon.ico" group-title="Muzica",UTV HD (1080i)
+http://92.83.151.161:8808/play/a054/index.m3u8
