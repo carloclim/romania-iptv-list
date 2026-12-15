@@ -15,7 +15,6 @@ dead,Generale,IasiTV Life (1080p) [Not 24/7],iptv-org-ro,1080,https://tv.streamb
 dead,Generale,Kanal D,override,0,https://stream2.kanald.ro/iphone/knd-live.m3u8
 dead,Generale,Kanal D2 (1080i),iptv-org-ro,1080,https://stream2.kanald.ro/iphone/knd2-live.m3u8
 dead,Generale,Mireasa Extra,iptv-org-ro,0,rtmp://stream1.antenaplay.ro/live/MireasaExtra
-dead,Generale,NHL AntenaPlay (576i) [Not 24/7],iptv-org-ro,576,https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
 dead,Generale,Prima TV,curated,0,https://stream1.1616.ro:1945/prima/livestream/playlist.m3u8
 dead,Muzica,Balkan TV,curated,0,https://live3.cdn.dejacast.com/balkantv/balkantv_0.m3u8
 dead,Muzica,Dibi TV,override,0,https://live3.cdn.dejacast.com/dibitv/dibitv_0.m3u8
@@ -111,6 +110,7 @@ working,Generale,National TV,iptv-org-ro,0,https://hls01ns.antenaplay.ro/hls/nat
 working,Generale,National TV2 (1080i),iptv-org-ro,1080,http://91.235.165.117:8002/play/a098/index.m3u8
 working,Generale,NBA AntenaPlay (576p),iptv-org-ro,576,https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 working,Generale,NCN (576p),iptv-org-ro,576,https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8
+working,Generale,NHL AntenaPlay (576p) [Not 24/7],iptv-org-ro,576,https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 working,Generale,Nostalgia TV (1080p),iptv-org-ro,1080,https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 working,Generale,Observator News (360p),iptv-org-ro,360,https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 working,Generale,Orizont TV (576i),iptv-org-ro,576,https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
