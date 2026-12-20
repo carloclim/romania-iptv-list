@@ -20,7 +20,7 @@ dead,Generale,Mireasa Extra,iptv-org-ro,0,rtmp://stream1.antenaplay.ro/live/Mire
 dead,Generale,Prima TV,curated,0,https://stream1.1616.ro:1945/prima/livestream/playlist.m3u8
 dead,Generale,Roman TV (720p),iptv-org-ro,720,https://twitch.n4ri.xyz/romantv__/index.m3u8
 dead,Generale,Salajeanul INFO (720p),iptv-org-ro,720,https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
-dead,Generale,Traditional TV (1080p),iptv-org-ro,1080,http://83.103.149.75:8085/udp/239.30.0.9:4000
+dead,Kids,Nicktoons (576p),override,576,http://91.235.165.117:8001/play/a061/index.m3u8
 dead,Muzica,Balkan TV,curated,0,https://live3.cdn.dejacast.com/balkantv/balkantv_0.m3u8
 dead,Muzica,Dibi TV,override,0,https://live3.cdn.dejacast.com/dibitv/dibitv_0.m3u8
 dead,Muzica,Noroc TV,curated,0,https://live3.cdn.dejacast.com/noroctv/noroctv_0.m3u8
@@ -125,6 +125,7 @@ working,Generale,SkyShowtime 2,iptv-org-ro,0,https://rundle.tv/proxy5.php?src=ht
 working,Generale,Smart TV (576i),iptv-org-ro,576,https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
 working,Generale,SperantaTV (1080p),iptv-org-ro,1080,https://jstre.am/live/jsl:2gNjpghXRLE.m3u8
 working,Generale,Telestar1,free-tv-ro,0,https://dvb.tennet.ro/mobile_tv/telestar.m3u8
+working,Generale,Traditional TV (1080p),iptv-org-ro,1080,http://83.103.149.75:8085/udp/239.30.0.9:4000
 working,Generale,Trinitas TV (576i),iptv-org-ro,576,https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 working,Generale,TV Arad (576i),iptv-org-ro,576,https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8
 working,Generale,TV AS,iptv-org-ro,0,https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
@@ -147,7 +148,6 @@ working,Kids,Disney Junior (576i),override,576,https://rundle.tv/proxy5.php?src=
 working,Kids,Minimax (576i),iptv-org-ro,576,https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
 working,Kids,Nick Jr. (576i),override,576,http://91.235.165.117:8001/play/a038/index.m3u8
 working,Kids,Nickelodeon (576i),override,576,http://91.235.165.117:8001/play/a05z/index.m3u8
-working,Kids,Nicktoons (576p),override,576,http://91.235.165.117:8001/play/a061/index.m3u8
 working,Kids,TraLaLa DSN,iptv-org-ro,0,https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 working,Kids,TraLaLa TV,iptv-org-ro,0,https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
 working,Muzica,Atomic Academy TV,curated,0,https://atomic.streamnet.ro/academia.m3u8
