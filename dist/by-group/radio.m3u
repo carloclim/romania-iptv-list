@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz" tvg-shift="0" deinterlace="-1"
 ## Lista IPTV Romania - agregata automat
-## Generat automat: 2026-12-30 11:22 UTC  |  Canale: 16
+## Generat automat: 2026-12-31 11:41 UTC  |  Canale: 14
 ## Surse: curated, free-tv-ro, iptv-org-ro, override
 ## Nu se stocheaza fisiere video; doar linkuri publice. Vezi README (nota legala).
 
@@ -12,9 +12,6 @@ https://edge126.rcs-rds.ro/profm/profm.mp3
 
 #EXTINF:-1 tvg-id="EuropaFM.ro" tvg-name="Europa FM" tvg-logo="https://logo.clearbit.com/europafm.ro" group-title="Radio",Europa FM
 https://astreaming.edi.ro:8443/EuropaFM_aac
-
-#EXTINF:-1 tvg-id="VirginRadio.ro" tvg-name="Virgin Radio" tvg-logo="https://logo.clearbit.com/virginradio.ro" group-title="Radio",Virgin Radio
-http://astreaming.virginradio.ro:8000/virgin_aacp_64k
 
 #EXTINF:-1 tvg-id="KissFM.ro" tvg-name="Kiss FM" tvg-logo="https://www.kissfm.ro/favicon.ico" group-title="Radio",Kiss FM
 https://live.kissfm.ro/kissfm.aacp
@@ -42,9 +39,6 @@ https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaIasi.ro@SD" tvg-name="Radio Romania Iasi (576p)" tvg-logo="https://www.radioiasi.ro/favicon.ico" group-title="Radio",Radio Romania Iasi (576p)
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RadioRomaniaOlteniaCraiova.ro@SD" tvg-name="Radio Romania Oltenia-Craiova (576p)" tvg-logo="https://www.radiooltenia.ro/favicon.ico" group-title="Radio",Radio Romania Oltenia-Craiova (576p)
-https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaTarguMures.ro@SD" tvg-name="Radio Romania Targu Mures (576p)" tvg-logo="https://www.radiomures.ro/favicon.ico" group-title="Radio",Radio Romania Targu Mures (576p)
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
